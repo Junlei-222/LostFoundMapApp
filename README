@@ -1,0 +1,26 @@
+# Lost & Found Map Mobile App – SIT305 Task 9.1P
+
+## Features Implemented
+- Places Autocomplete for location input
+- Get current location using device GPS
+- Radius‑based search (Haversine formula)
+- Show all lost/found items on Google Map with clustering
+- Markers colour‑coded: red (lost), green (found)
+- Firebase Realtime Database for data storage
+
+## How to Run
+1. Clone the repository
+2. Add your `google-services.json` file to the `app/` folder
+3. Open in Android Studio
+4. Sync Gradle and run on an emulator or real device (API 24+)
+
+## API Keys Used
+- Google Maps SDK for Android
+- Places API
+- (No sensitive keys are hard‑coded in the repository; you need to add your own API key in `AndroidManifest.xml`)
+
+## Dependencies
+- Google Play Services (Maps, Location)
+- Places SDK
+- Firebase Realtime Database
+- Android Maps Utils (clustering)
